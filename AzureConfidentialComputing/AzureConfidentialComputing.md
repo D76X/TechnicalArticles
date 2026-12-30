@@ -56,8 +56,19 @@ aliasing, and memory remapping.
 
 ## Where they show up and common alternatives
 
-• Cloud & virtualization: Supported across major providers and hypervisors—for example, Microsoft Azure confidential VMs FAQ covers SEV-SNP integration, Amazon EC2 SEV-SNP documentation details instance support and tenancy rules, and VMware ESXi 9.0 SEV-SNP guide outlines on-prem requirements and caveats (like restrictions on certain live-migration or snapshot workflows). [1] (https://lenovopress.lenovo.com/lp2349-configuring-confidential-computing-with-amd-sev-snp-and-vmware-esxi-90?googsrc=ai-uk), [2] (https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-vm-faq?googsrc=ai-uk), [3] (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/sev-snp.html?googsrc=ai-uk)
-• Peers / related terms: Intel's closest counterpart in confidential VMs is Intel TDX (Trust Domain Extensions), and GPU workloads often pair CPU TEEs with NVIDIA Confidential Computing. [1] (https://docs.cloud.google.com/confidential-computing/confidential-vm/docs/confidential-vm-overview?googsrc=ai-uk)
+- Cloud & virtualization: 
+Supported across major providers and hypervisors—for example, `Microsoft Azure confidential VMs FAQ` covers SEV-SNP integration, 
+`Amazon EC2 SEV-SNP` documentation details instance support and tenancy rules, and `VMware ESXi 9.0 SEV-SNP` guide outlines on-prem requirements and caveats (like restrictions on certain live-migration or snapshot workflows). 
+
+[1] (https://lenovopress.lenovo.com/lp2349-configuring-confidential-computing-with-amd-sev-snp-and-vmware-esxi-90?googsrc=ai-uk), 
+[2] (https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-vm-faq?googsrc=ai-uk), 
+[3] (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/sev-snp.html?googsrc=ai-uk)
+
+- Peers / related terms: 
+`Intel's closest counterpart in confidential VMs is Intel TDX (Trust Domain Extensions), and 
+`GPU workloads often pair CPU TEEs with NVIDIA Confidential Computing`. 
+
+[1] (https://docs.cloud.google.com/confidential-computing/confidential-vm/docs/confidential-vm-overview?googsrc=ai-uk)
 
 ---
 
